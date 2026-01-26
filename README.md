@@ -4,9 +4,9 @@ This is simple portfolio website created by using languages such as HTML, CSS an
 It contains the information about the person related to its profession.
 It shows the works, projects created by the person.
 
-![Screenshot 2024-10-08 205204](<img width="1920" height="1020" alt="Screenshot 2026-01-26 131459" src="https://github.com/user-attachments/assets/1ab7bacd-8645-4934-9769-64265e7d56c9" />)
-![Screenshot 2024-10-08 205214](<img width="1920" height="890" alt="Untitled design" src="https://github.com/user-attachments/assets/8e3fcc05-300e-452c-8fce-77540dfbb78b" />
-)
+![Screenshot 2024-10-08 205204](https://github.com/user-attachments/assets/e29cceff-597c-4283-b4e2-0afe56f9f2cd)
+
+![Screenshot 2024-10-08 205214](https://github.com/user-attachments/assets/fe8f8a19-ab14-4324-986a-3b21e885629d)
 
 ![Screenshot 2024-10-08 205230](https://github.com/user-attachments/assets/c0ffc4a3-173e-4011-bd55-b2d096a10e6e)
 
